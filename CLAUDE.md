@@ -4,6 +4,6 @@
 - Never merge PRs unless the author explicitly asks; the author reviews first.
 - Each how-to is one page in `guides/`; `README.md` is the index linking to all of them. Screenshots live in `images/`.
 - The GitHub Pages site is built from the `main` branch; `README.md` is its home page (see `_config.yml`).
-- When adding a guide, also add it to the dropdown in `.github/ISSUE_TEMPLATE/problem-report.yml`. Always quote each option: an unquoted `: ` turns it into a YAML key/value pair and the form shows `{...}`.
-- Every guide follows the same layout: `# Claude Code: …` title, one-line summary, `[← All tricks](../README.md)`, `## The problem`, `## The solution`, then the shared footer (report-a-problem link and author line).
+- Issue forms live in `.github/ISSUE_TEMPLATE/` (`problem-report.yml`, `idea.yml`, `config.yml`). When adding a guide, also add it to the dropdown in `problem-report.yml`. Always quote each option: an unquoted `: ` turns it into a YAML key/value pair and the form shows `{...}`.
+- Every guide follows the same layout: `# Claude Code: …` title, one-line summary, `[← All tricks](../README.md)`, `## The problem`, `## The solution`, then the shared footer (feedback link and author line).
 - Image names start with the product (`claude-cli-…`, `macos-…`) and describe what is shown.

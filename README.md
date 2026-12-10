@@ -18,9 +18,10 @@ _Coming soon._
 
 ---
 
-## Something doesn't work?
+## Feedback
 
-[Report a problem](https://github.com/1st/claude-tricks/issues/new?template=problem-report.yml) in this repository. The form asks which guide and step failed, what happened instead, and your OS and Claude versions.
+- 🐞 **[Something doesn't work?](https://github.com/1st/claude-tricks/issues/new?template=problem-report.yml)** Tell me which guide and step failed.
+- 💡 **[Have an idea?](https://github.com/1st/claude-tricks/issues/new?template=idea.yml)** Suggest a new trick or a way to improve a guide.
 
 ## Author
 
