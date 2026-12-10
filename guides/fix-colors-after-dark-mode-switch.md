@@ -1,10 +1,14 @@
-# Claude CLI: fix hard-to-read colors after a light/dark mode switch
+# Claude Code: fix hard-to-read colors after a light/dark mode switch
 
-If macOS switches between light and dark mode while Claude CLI is running, some colors can stay tuned for the old mode. Blue text on a dark background, for example, becomes very hard to read.
+How to get readable colors back in Claude CLI after macOS switches between light and dark mode.
 
 [← All tricks](../README.md)
 
-## The fix
+## The problem
+
+If macOS switches between light and dark mode while Claude CLI is running, some colors can stay tuned for the old mode. Blue text on a dark background, for example, becomes very hard to read.
+
+## The solution
 
 1. Type `/theme` at the Claude CLI prompt.
 2. Select any other theme.

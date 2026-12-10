@@ -1,16 +1,22 @@
 # Claude Code: commit without the "Co-Authored-By: Claude" line
 
-By default, Claude Code adds attribution to the commits and pull requests it creates, for example:
+How to stop Claude Code from adding its attribution to your commits and pull requests.
+
+[← All tricks](../README.md)
+
+## The problem
+
+By default, Claude Code adds attribution to the commits and pull requests it creates. Every commit message ends with:
 
 ```
 Co-Authored-By: Claude <noreply@anthropic.com>
 ```
 
-and a "🤖 Generated with Claude Code" line at the end of PR descriptions. Here's how to turn that off so your commits contain only your own name.
+and PR descriptions end with a "🤖 Generated with Claude Code" line. If you want your commits to contain only your own name, turn this off.
 
-[← All tricks](../README.md)
+## The solution
 
-## The setting
+### The setting
 
 Add this `attribution` block to a Claude settings file:
 
@@ -30,7 +36,7 @@ Add this `attribution` block to a Claude settings file:
 
 If the file already has other settings, add the `attribution` key to the existing object. Don't replace the whole file. Start a new session for the change to take effect.
 
-## Which settings file to use
+### Which settings file to use
 
 - **On your computer (CLI and Desktop):** `~/.claude/settings.json` in your home directory.
 - **On a server:** `~/.claude/settings.json` in the home directory of the user who runs `claude` on that machine.

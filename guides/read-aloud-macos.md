@@ -1,4 +1,4 @@
-# Claude CLI: read answers aloud on macOS
+# Claude Code: read answers aloud on macOS
 
 How to make [Claude Code](https://claude.com/claude-code) (the `claude` CLI) **speak its answers aloud** on macOS, with colors and formatting kept and each word highlighted as it is read.
 
@@ -71,7 +71,7 @@ To go back to the new renderer, type:
 
 Claude relaunches the current session in the new UI and saves the setting for all new sessions:
 
-![Claude CLI after switching back to the new full-screen renderer](../images/screenshot-enable-new-ui.png)
+![Claude CLI after switching back to the new full-screen renderer](../images/claude-cli-tui-fullscreen.png)
 
 ### Step 2: Enable Speak selection in macOS
 
@@ -95,7 +95,7 @@ Claude relaunches the current session in the new UI and saves the setting for al
 3. macOS reads the text aloud and **highlights each word as it is spoken**, which makes it easy to follow along or to look away and just listen.
 4. Use the controller in the top-right corner to change the speed (**1x**), pause, skip, or stop. Pressing <kbd>⌥ Option</kbd> + <kbd>Esc</kbd> again also stops reading.
 
-![Claude CLI answer being read aloud: the word "everyone." is highlighted and the speech controller is visible](../images/claude-cli-reading-highlight.png)
+![Claude CLI answer being read aloud: the word "years." is highlighted and the speech controller is visible](../images/claude-cli-reading-highlight.png)
 
 ---
 
