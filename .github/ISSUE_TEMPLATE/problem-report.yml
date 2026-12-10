@@ -1,0 +1,50 @@
+name: Something doesn't work
+description: A guide's steps didn't work for you
+title: "[Problem]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! These details help me reproduce the problem.
+  - type: dropdown
+    id: guide
+    attributes:
+      label: Which guide did you follow?
+      options:
+        - Read Claude's answers aloud on macOS
+        - Commit without the "Co-Authored-By: Claude" line
+        - Fix hard-to-read colors after a light/dark mode switch
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: Which step failed?
+      placeholder: e.g. Step 2, turning on Speak selection
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened instead?
+      description: Error messages and screenshots are welcome.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS version
+      placeholder: e.g. macOS 26.1
+    validations:
+      required: true
+  - type: input
+    id: claude-version
+    attributes:
+      label: Claude Code or app version
+      placeholder: output of `claude --version`, or the Desktop / mobile app version
+  - type: input
+    id: terminal
+    attributes:
+      label: Terminal app (for CLI guides)
+      placeholder: e.g. Terminal, iTerm2, Ghostty
