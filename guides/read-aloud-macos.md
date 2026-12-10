@@ -2,19 +2,15 @@
 
 How to make [Claude Code](https://claude.com/claude-code) (the `claude` CLI) **speak its answers aloud** on macOS, with colors and formatting kept and each word highlighted as it is read.
 
-[← All tips](../README.md)
+[← All tricks](../README.md)
 
 ![Claude CLI reading an answer aloud, with the current word highlighted](../images/claude-cli-reading-highlight.png)
 
 ## TL;DR
 
-1. Start Claude with mouse tracking turned off:
-   ```bash
-   CLAUDE_CODE_DISABLE_MOUSE=1 claude
-   ```
-   To make this permanent, [add it to `~/.claude/settings.json`](#make-it-permanent).
-2. Turn on **Speak selection** in macOS (see [step 2](#step-2-enable-speak-selection-in-macos)).
-3. Select text in Claude's answer and press <kbd>⌥ Option</kbd> + <kbd>Esc</kbd>.
+1. Turn off mouse tracking in Claude CLI ([see how](#step-1-turn-off-mouse-tracking-in-claude-cli)).
+2. Turn on **Speak selection** in macOS ([see how](#step-2-enable-speak-selection-in-macos)).
+3. Select text in Claude's answer and press <kbd>⌥ Option</kbd> + <kbd>Esc</kbd> ([see how](#step-3-listen-to-claudes-answers)).
 
 ---
 
@@ -139,4 +135,4 @@ Ideally Claude CLI would support **Read Aloud** natively, next to the existing v
 
 Something doesn't work? [Report a problem](../README.md#something-doesnt-work).
 
-Written by **[Anton Danylchenko](https://github.com/1st)**. 👉 [Follow @1st on GitHub](https://github.com/1st) for more tips.
+Written by **[Anton Danylchenko](https://github.com/1st)**. 👉 [Follow @1st on GitHub](https://github.com/1st) for more tricks.

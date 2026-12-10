@@ -8,7 +8,7 @@ Co-Authored-By: Claude <noreply@anthropic.com>
 
 and a "🤖 Generated with Claude Code" line at the end of PR descriptions. Here's how to turn that off so your commits contain only your own name.
 
-[← All tips](../README.md)
+[← All tricks](../README.md)
 
 ## On your computer (CLI and Desktop)
 
@@ -56,4 +56,4 @@ Every session that works on this repository, local or cloud, will then commit wi
 
 Something doesn't work? [Report a problem](../README.md#something-doesnt-work).
 
-Written by **[Anton Danylchenko](https://github.com/1st)**. 👉 [Follow @1st on GitHub](https://github.com/1st) for more tips.
+Written by **[Anton Danylchenko](https://github.com/1st)**. 👉 [Follow @1st on GitHub](https://github.com/1st) for more tricks.
