@@ -6,6 +6,7 @@ Practical how-tos for **Claude Code (CLI)**, the **Claude Desktop** app and the 
 
 - **[Read Claude's answers aloud on macOS](guides/read-aloud-macos.md)**: make macOS speak Claude CLI replies, with colors kept and each word highlighted as it is read.
 - **[Commit without the "Co-Authored-By: Claude" line](guides/remove-co-authored-by.md)**: turn off Claude's attribution in commits and PRs, locally, on a server and in the cloud.
+- **[Fix hard-to-read colors after a light/dark mode switch](guides/fix-colors-after-dark-mode-switch.md)**: get readable colors back when macOS changes appearance while Claude is running.
 
 ## Claude Desktop
 

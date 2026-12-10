@@ -97,18 +97,6 @@ Claude relaunches the current session in the new UI and saves the setting for al
 
 ---
 
-## Troubleshooting
-
-### Blue text is hard to read on a dark background
-
-If macOS switches between light and dark mode while Claude is running, some colors (especially blue text) can stay tuned for the old mode and become hard to read. To fix it:
-
-1. Type `/theme` at the Claude CLI prompt.
-2. Select any other theme.
-3. Run `/theme` again and select **Auto**.
-
-Claude then picks the right colors for the current macOS appearance.
-
 ## Other workarounds
 
 I tried these before finding the solution above. They work, but each has a drawback.
