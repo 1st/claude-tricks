@@ -1,8 +1,3 @@
----
-title: Commit without Co-Authored-By
-nav_order: 3
----
-
 # Claude Code: commit without the "Co-Authored-By: Claude" line
 
 How to stop Claude Code from adding its attribution to your commits and pull requests.
