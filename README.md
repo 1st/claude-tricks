@@ -20,12 +20,7 @@ _Coming soon._
 
 ## Something doesn't work?
 
-[Open a new issue](https://github.com/1st/claude-tricks/issues/new) in this repository. Please include:
-
-- a link to the guide you followed
-- your OS version, plus the terminal app if you use the CLI (Terminal, iTerm2, Ghostty, …)
-- your Claude Code version (`claude --version`) or app version
-- which step failed and what happened instead
+[Report a problem](https://github.com/1st/claude-tricks/issues/new?template=problem-report.yml) in this repository. The form asks which guide and step failed, what happened instead, and your OS and Claude versions.
 
 ## Author
 
