@@ -60,3 +60,47 @@ body {
     border-radius: 6px;
   }
 }
+
+// Explicit rules, so the palette applies even where the theme hard-codes colors
+.page-header {
+  color: #fff;
+}
+
+.main-content {
+  color: $body-text-color;
+
+  h1, h2, h3, h4, h5, h6 {
+    color: $section-headings-color;
+  }
+
+  a {
+    color: $body-link-color;
+  }
+
+  code {
+    color: $code-text-color;
+    background-color: $code-bg-color;
+  }
+
+  pre {
+    background-color: $code-bg-color;
+  }
+
+  pre > code {
+    color: $body-text-color;
+    background-color: transparent;
+  }
+
+  blockquote {
+    color: $blockquote-text-color;
+    border-left-color: $border-color;
+  }
+
+  hr {
+    background-color: $hr-border-color;
+  }
+
+  .site-footer {
+    border-top-color: $border-color;
+  }
+}
