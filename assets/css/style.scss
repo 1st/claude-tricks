@@ -107,3 +107,9 @@ body {
     border-top-color: $border-color;
   }
 }
+
+// Banner title links to the home page
+.page-header .project-name a {
+  color: inherit;
+  text-decoration: none;
+}
