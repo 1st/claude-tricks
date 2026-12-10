@@ -113,3 +113,24 @@ body {
   color: inherit;
   text-decoration: none;
 }
+
+// GitHub icon in the top-right corner of the banner
+.page-header {
+  position: relative;
+}
+
+.github-link {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: #fff;
+  opacity: 0.85;
+  line-height: 0;
+  transition: opacity 0.2s, transform 0.2s;
+
+  &:hover,
+  &:focus {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
