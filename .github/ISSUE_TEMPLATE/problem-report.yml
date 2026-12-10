@@ -11,10 +11,10 @@ body:
     attributes:
       label: Which guide did you follow?
       options:
-        - Read Claude's answers aloud on macOS
-        - Commit without the "Co-Authored-By: Claude" line
-        - Fix hard-to-read colors after a light/dark mode switch
-        - Other / not sure
+        - "Read Claude's answers aloud on macOS"
+        - 'Commit without the "Co-Authored-By: Claude" line'
+        - "Fix hard-to-read colors after a light/dark mode switch"
+        - "Other / not sure"
     validations:
       required: true
   - type: input
