@@ -2,8 +2,6 @@
 
 Practical how-tos for **Claude Code (CLI)**, the **Claude Desktop** app and the **Claude mobile** apps. Each guide solves one real problem I ran into, with exact steps and screenshots.
 
-> **Author:** [Anton Danylchenko](https://github.com/1st). If these tips save you time, ⭐ star this repo and [follow me on GitHub](https://github.com/1st) for more.
-
 ## Claude Code (CLI)
 
 - **[Read Claude's answers aloud on macOS](guides/read-aloud-macos.md)**: make macOS speak Claude CLI replies, with colors kept and each word highlighted as it is read.
