@@ -4,7 +4,9 @@ How to make [Claude Code](https://claude.com/claude-code) (the `claude` CLI) **s
 
 [← All tricks](../README.md)
 
-![Claude CLI reading an answer aloud, with the current word highlighted](../images/claude-cli-reading-highlight.png)
+![Animation: text is selected in Claude CLI, then macOS reads it aloud and highlights each word as it is spoken](../images/claude-cli-reading-highlight-animated.png)
+
+*Select text, press <kbd>⌥ Option</kbd> + <kbd>Esc</kbd>, and macOS reads it aloud, highlighting each word.*
 
 ## TL;DR
 
