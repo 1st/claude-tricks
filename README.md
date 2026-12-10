@@ -1,3 +1,9 @@
+---
+title: Home
+nav_order: 1
+permalink: /
+---
+
 # Claude tips & tricks
 
 Practical how-tos for **Claude Code (CLI)**, the **Claude Desktop** app and the **Claude mobile** apps. Each guide solves one real problem I ran into, with exact, tested steps.

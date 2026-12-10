@@ -1,3 +1,8 @@
+---
+title: Read answers aloud on macOS
+nav_order: 2
+---
+
 # Claude Code: read answers aloud on macOS
 
 How to make [Claude Code](https://claude.com/claude-code) (the `claude` CLI) **speak its answers aloud** on macOS, with colors and formatting kept and each word highlighted as it is read.
