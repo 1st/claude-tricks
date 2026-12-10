@@ -1,5 +1,5 @@
-name: Something doesn't work
-description: A guide's steps didn't work for you
+name: "🐞 Something doesn't work"
+description: "The steps in a guide didn't work for you"
 title: "[Problem]: "
 labels: ["bug"]
 body:

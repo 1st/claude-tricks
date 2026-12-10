@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "⚙️ Bug in Claude Code itself"
+    url: https://github.com/anthropics/claude-code/issues
+    about: "This repo only has guides and can't fix Claude Code. Report bugs in Claude Code to Anthropic."
+  - name: "📖 Browse all tricks"
+    url: https://1st.github.io/claude-tricks/
+    about: "Maybe your question is already answered in one of the guides."

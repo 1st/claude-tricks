@@ -18,6 +18,6 @@ Claude then picks the right colors for the current macOS appearance.
 
 ---
 
-Something doesn't work? [Report a problem](../README.md#something-doesnt-work).
+Something doesn't work, or have an idea? [Send feedback](../README.md#feedback).
 
 Written by **[Anton Danylchenko](https://github.com/1st)**. 👉 [Follow @1st on GitHub](https://github.com/1st) for more tricks.

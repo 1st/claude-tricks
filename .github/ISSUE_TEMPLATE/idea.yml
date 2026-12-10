@@ -1,0 +1,41 @@
+name: "💡 Suggest a trick or improvement"
+description: "Share a new Claude trick, or an idea to make an existing guide better"
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for sharing! Good ideas may become a new guide, and I'll credit you."
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "What kind of idea is it?"
+      options:
+        - "A new trick or guide"
+        - "Improve an existing guide"
+        - "Something else"
+    validations:
+      required: true
+  - type: dropdown
+    id: product
+    attributes:
+      label: "Which Claude product is it about?"
+      options:
+        - "Claude Code (CLI)"
+        - "Claude Desktop"
+        - "Claude mobile"
+        - "Several / not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your idea"
+      description: "What problem does it solve, or what should change?"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Steps or solution (optional)"
+      description: "If you already know how to do it, describe the steps. Screenshots are welcome."
