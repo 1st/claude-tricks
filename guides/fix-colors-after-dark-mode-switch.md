@@ -1,3 +1,8 @@
+---
+title: Fix colors after a dark mode switch
+nav_order: 4
+---
+
 # Claude Code: fix hard-to-read colors after a light/dark mode switch
 
 How to get readable colors back in Claude CLI after macOS switches between light and dark mode.
