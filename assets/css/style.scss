@@ -1,24 +1,27 @@
 ---
 ---
 
-// Modern color palette on top of the Cayman theme.
+// Claude-inspired warm palette on top of the Cayman theme.
 // Change the colors here; the layout stays Cayman's.
-$header-bg-color: #4f46e5;              // indigo
-$header-bg-color-secondary: #9333ea;    // purple
-$section-headings-color: #4338ca;
-$body-text-color: #1f2937;
-$body-link-color: #4f46e5;
-$blockquote-text-color: #6b7280;
-$code-bg-color: #f5f3ff;
-$code-text-color: #4c1d95;
-$border-color: #e5e7eb;
-$table-border-color: #e5e7eb;
-$hr-border-color: #e5e7eb;
+$header-bg-color: #c15f3c;              // deep terracotta
+$header-bg-color-secondary: #d97757;    // Claude coral
+$section-headings-color: #b2502e;
+$body-text-color: #3d3929;              // warm dark brown-gray
+$body-link-color: #c15f3c;
+$link-hover-color: #8f3f22;
+$page-bg-color: #faf9f5;                // cream
+$blockquote-text-color: #6f6a5c;
+$code-bg-color: #f0eee6;
+$code-text-color: #9a4524;
+$border-color: #e6e1d6;
+$table-border-color: #e6e1d6;
+$hr-border-color: #e6e1d6;
 
 @import "jekyll-theme-cayman";
 
 // Small modern touches
 body {
+  background-color: $page-bg-color;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
 }
 
@@ -41,11 +44,11 @@ body {
 
   img {
     border-radius: 10px;
-    box-shadow: 0 4px 24px rgba(17, 24, 39, 0.12);
+    box-shadow: 0 4px 24px rgba(61, 57, 41, 0.15);
   }
 
   a:hover {
-    color: $header-bg-color-secondary;
+    color: $link-hover-color;
   }
 
   kbd {
@@ -54,8 +57,8 @@ body {
     font-size: 0.85em;
     font-family: inherit;
     color: $body-text-color;
-    background: #f9fafb;
-    border: 1px solid #d1d5db;
+    background: #fff;
+    border: 1px solid $border-color;
     border-bottom-width: 2px;
     border-radius: 6px;
   }

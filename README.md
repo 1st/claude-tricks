@@ -32,3 +32,5 @@ Created by **[Anton Danylchenko](https://github.com/1st)**.
 ## License
 
 [MIT](LICENSE)
+
+<sub>This is an independent, community project. It is not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic.</sub>
