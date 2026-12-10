@@ -10,9 +10,9 @@ and a "🤖 Generated with Claude Code" line at the end of PR descriptions. Here
 
 [← All tricks](../README.md)
 
-## On your computer (CLI and Desktop)
+## The setting
 
-Add the `attribution` setting to your user settings file `~/.claude/settings.json`:
+Add this `attribution` block to a Claude settings file:
 
 ```json
 {
@@ -28,29 +28,13 @@ Add the `attribution` setting to your user settings file `~/.claude/settings.jso
 - `"pr": ""` removes the "Generated with Claude Code" line from pull request descriptions.
 - `"sessionUrl": false` stops Claude from adding a link to its session.
 
-If the file already has other settings, add the `attribution` key to the existing object. Don't replace the whole file.
+If the file already has other settings, add the `attribution` key to the existing object. Don't replace the whole file. Start a new session for the change to take effect.
 
-Start a new session for the change to take effect.
+## Which settings file to use
 
-## On a server
-
-Claude Code on a server reads the same file, in the home directory of the user who runs `claude`. Add the same `attribution` block to `~/.claude/settings.json` on that machine.
-
-## Claude Code in the cloud
-
-Cloud sessions don't see the settings file on your computer. Put the setting in the repository instead, in `.claude/settings.json`, and commit it:
-
-```json
-{
-  "attribution": {
-    "commit": "",
-    "pr": "",
-    "sessionUrl": false
-  }
-}
-```
-
-Every session that works on this repository, local or cloud, will then commit without attribution.
+- **On your computer (CLI and Desktop):** `~/.claude/settings.json` in your home directory.
+- **On a server:** `~/.claude/settings.json` in the home directory of the user who runs `claude` on that machine.
+- **Claude Code in the cloud:** cloud sessions don't see the settings file on your computer, so add the block to `.claude/settings.json` inside the repository and commit it. Every session that works on this repository, local or cloud, then commits without attribution.
 
 ---
 
